@@ -3,31 +3,26 @@
 아래의 코드를 살펴봅시다.
 
 
-***
 
-var myArray = [1,2,3];
+`var myArray = [1,2,3];`
 
-myArray.forEach(function(element){
-  console.log(element);
-});
+`myArray.forEach(function(element){`
+  `console.log(element);`
+`});`
 
-***
 
 
 myArray라는 배열이 있고, 이 배열의 forEach의 함수에 인자(parameter)로 변수가 아닌 함수를 작성하였습니다. 함수의 인자로 변수가 아닌 함수가 들어가는 것이 좀 이상하게 보일 수도 있습니다. 다음과 같이 풀어서 작성해봅시다.
 
 
-***
+`var myArray = [1,2,3];`
 
-var myArray = [1,2,3];
+`var myCallback = function(element){`
+  `console.log(element);`
+`};`
 
-var myCallback = function(element){
-  console.log(element);
-};
+`myArray.forEach(myCallback);`
 
-myArray.forEach(myCallback);
-
-***
 
 
 함수를 myCallback 변수에 넣은 후, myArray.forEach 함수에 myCallback 변수를 전달하는 식입니다.
@@ -38,12 +33,10 @@ myArray.forEach(myCallback);
 
 
 
-***
-$("#myButton").on("click", function() {
-  console.log("clicked");
-});
+`$("#myButton").on("click", function() {`
+  `console.log("clicked");`
+`});`
 
-***
 
 
 jQuery로 #myButton이 click되었을때 "clicked"라는 문구를 출력하는 함수인데 $("selector").on("event",callback_함수)의 형태로 callback함수가 들어가 있습니다.
